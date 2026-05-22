@@ -1,0 +1,6 @@
+{
+  "name": "Atelier de Mode & d'Art Bamby",
+  "description": "Un espace de création artistique et haute couture où Bamby présente et vend ses concepts exclusifs de mode aux grandes maisons de luxe pour les top-modèles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
